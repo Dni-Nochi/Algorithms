@@ -15,3 +15,6 @@
 // export { twoSum } from './167_Two_Sum_2_Input_Array_Is_Sorted';
 // export { sortedSquares } from './977_Squares_of_a_Sorted_Array';
 // export { sortArray } from './912_sort_an_array';
+// export { insertionSortList } from './147_insertion_sort_list';
+// export { sortArrayByParity } from './905_sort_array_by_parity';
+export { romanInteger } from './13_roman_to_integer';

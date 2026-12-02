@@ -1,6 +1,6 @@
 const arrayNums = [1, 3, 22, 2, 4, 10, 11, 100, 201];
 
-function sortArrayByParity(nums: number[]): number[] {
+export function sortArrayByParity(nums: number[]): number[] {
   let left = 0;
   let right = nums.length - 1;
 
